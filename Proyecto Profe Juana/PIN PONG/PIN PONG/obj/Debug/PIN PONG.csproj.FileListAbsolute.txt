@@ -1,0 +1,20 @@
+F:\Proyecto Profe Juana\PIN PONG\PIN PONG\bin\Debug\PIN PONG.exe.config
+F:\Proyecto Profe Juana\PIN PONG\PIN PONG\bin\Debug\PIN PONG.exe
+F:\Proyecto Profe Juana\PIN PONG\PIN PONG\bin\Debug\PIN PONG.pdb
+F:\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN PONG.csproj.AssemblyReference.cache
+F:\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN_PONG.Form1.resources
+F:\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN_PONG.Properties.Resources.resources
+F:\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN PONG.csproj.GenerateResource.cache
+F:\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN PONG.csproj.CoreCompileInputs.cache
+F:\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN PONG.exe
+F:\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN PONG.pdb
+C:\Users\zaidr\Downloads\Proyecto Profe Juana\PIN PONG\PIN PONG\bin\Debug\PIN PONG.exe.config
+C:\Users\zaidr\Downloads\Proyecto Profe Juana\PIN PONG\PIN PONG\bin\Debug\PIN PONG.exe
+C:\Users\zaidr\Downloads\Proyecto Profe Juana\PIN PONG\PIN PONG\bin\Debug\PIN PONG.pdb
+C:\Users\zaidr\Downloads\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN PONG.csproj.AssemblyReference.cache
+C:\Users\zaidr\Downloads\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN_PONG.Form1.resources
+C:\Users\zaidr\Downloads\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN_PONG.Properties.Resources.resources
+C:\Users\zaidr\Downloads\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN PONG.csproj.GenerateResource.cache
+C:\Users\zaidr\Downloads\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN PONG.csproj.CoreCompileInputs.cache
+C:\Users\zaidr\Downloads\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN PONG.exe
+C:\Users\zaidr\Downloads\Proyecto Profe Juana\PIN PONG\PIN PONG\obj\Debug\PIN PONG.pdb
